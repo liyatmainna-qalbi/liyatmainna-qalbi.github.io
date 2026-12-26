@@ -2,65 +2,79 @@
 <html lang="tr" dir="ltr">
 <head>
 <meta charset="utf-8">
-<link rel="icon" href="icon.png">
-<link rel="apple-touch-icon" href="icon.png">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gizlilik Politikası – Liyatmainna Qalbi (ليطمئن قلبي)</title>
-<meta name="theme-color" content="#F6E6E4">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="alternate" hreflang="de" href="datenschutz.html">
+<link rel="alternate" hreflang="en" href="datenschutz-en.html">
+<link rel="alternate" hreflang="fr" href="datenschutz-fr.html">
+<link rel="alternate" hreflang="tr" href="datenschutz-tr.html">
+<link rel="alternate" hreflang="ar" href="datenschutz-ar.html">
+<meta name="theme-color" content="#FFFFFF">
 <style>
-:root{color-scheme:light;--bg:#F6E6E4;--bg2:#FDF3EB;--card:rgba(253,243,235,.82);--line:#E8D5D0;--text:#490D20;--muted:#685659;--accent:#65253B;--pill:#EFC8D3;--onpill:#4A3238}
+:root{color-scheme:light;--bg:#F6F1F0;--card:#FFFFFF;--line:#EAE0DE;--text:#2A1A20;--muted:#6E5D62;--accent:#7A2E46;--soft:#F8EDEF}
 *{box-sizing:border-box}
-html{background:var(--bg)}
-body{margin:0;min-height:100vh;color:var(--text);font:17px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,"Noto Sans Arabic",sans-serif;background:radial-gradient(120% 60% at 50% 0%,var(--bg2) 0%,var(--bg) 70%) fixed;overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
-.wrap{max-width:44rem;margin:0 auto;padding:1.25rem 1rem 3rem}
-header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.75rem;margin-bottom:1.25rem}
-.brand{font-weight:600;letter-spacing:.01em;color:var(--accent);display:flex;align-items:center;gap:.6rem}
-.brand img{width:3rem;height:3rem;border-radius:.7rem;box-shadow:0 2px 8px -3px rgba(74,50,56,.45)}
-nav{display:flex;flex-wrap:wrap;gap:.35rem}
-nav a{font-size:.85rem;text-decoration:none;color:var(--muted);padding:.3rem .7rem;border-radius:999px;border:1px solid var(--line);background:var(--card);transition:background .15s}
-nav a:hover{background:var(--pill)}
-nav a[aria-current]{background:var(--pill);color:var(--onpill);border-color:var(--onpill);font-weight:600}
-main{background:var(--card);border:1px solid var(--line);border-radius:1.5rem;padding:1.75rem 1.5rem 1.5rem;box-shadow:0 10px 30px -18px rgba(74,50,56,.45);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
-h1{font-size:1.7rem;line-height:1.25;margin:0 0 1rem;letter-spacing:-.01em}
-h2{font-size:1.1rem;line-height:1.4;margin:2rem 0 .5rem;padding-top:1.25rem;border-top:1px solid var(--line);color:var(--accent)}
+html{background:var(--bg);scroll-behavior:smooth;scroll-padding-top:5rem}
+body{margin:0;color:var(--text);font:16.5px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,"Noto Sans Arabic",sans-serif;overflow-wrap:anywhere;-webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%}
+.bar{position:sticky;top:0;z-index:2;background:rgba(255,255,255,.92);-webkit-backdrop-filter:saturate(1.4) blur(10px);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+.bar-in{max-width:48rem;margin:0 auto;padding:.6rem 1rem;display:flex;align-items:center;justify-content:space-between;gap:.75rem}
+.brand{display:flex;align-items:center;gap:.6rem;color:var(--text);text-decoration:none;font-weight:600;font-size:.98rem;white-space:nowrap;min-width:0}
+.brand img{width:2rem;height:2rem;border-radius:.5rem;flex:none}
+.lang{display:flex;flex:none;background:var(--soft);border-radius:.6rem;padding:.2rem;gap:.1rem}
+.lang a{display:block;min-width:2.25rem;text-align:center;padding:.3rem .45rem;border-radius:.45rem;font-size:.78rem;font-weight:600;letter-spacing:.03em;color:var(--muted);text-decoration:none}
+.lang a:hover{color:var(--accent)}
+.lang a[aria-current]{background:var(--card);color:var(--accent);box-shadow:0 1px 3px rgba(42,26,32,.14)}
+main{max-width:48rem;margin:1.5rem auto;padding:2.25rem 2.25rem 2rem;background:var(--card);border:1px solid var(--line);border-radius:1rem;box-shadow:0 1px 2px rgba(42,26,32,.04),0 8px 24px -16px rgba(42,26,32,.18)}
+h1{font-size:1.75rem;line-height:1.25;letter-spacing:-.015em;margin:0 0 .35rem}
+h1+p{color:var(--muted);font-size:.9rem;margin:0 0 1.25rem}
+h2{font-size:1.08rem;line-height:1.4;margin:2.1rem 0 .45rem;color:var(--accent)}
 h3{font-size:1rem;margin:1.25rem 0 .25rem}
-p{margin:.5rem 0}
-ul{margin:.5rem 0;padding-inline-start:1.25rem}
+p{margin:.45rem 0}
+ul{margin:.5rem 0;padding-inline-start:1.2rem}
 li{margin:.3rem 0}li::marker{color:var(--accent)}
 strong{font-weight:650}
-a{color:var(--accent);text-underline-offset:3px}
-mark{background:#FFE58A;color:#000;border-radius:.25rem;padding:0 .2rem}
-.more{display:inline-block;margin-top:1.25rem;padding:.65rem 1.1rem;border-radius:999px;background:var(--pill);color:var(--onpill);text-decoration:none;font-weight:600}
-.more:hover{filter:brightness(.97)}
-[dir=rtl] body{font-size:18px}
-@media (max-width:480px){main{padding:1.35rem 1.1rem 1.25rem;border-radius:1.25rem}h1{font-size:1.45rem}}
+a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px}
+mark{background:#FFE58A;color:#000;border-radius:.2rem;padding:0 .2rem}
+.toc{margin:1.25rem 0 .5rem;padding:1rem 1.25rem;background:var(--soft);border-radius:.75rem}
+.toc p{margin:0 0 .35rem;font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.toc ol{margin:0;padding-inline-start:1.4rem;columns:2;column-gap:2rem;font-size:.92rem}
+.toc li{margin:.15rem 0;break-inside:avoid}.toc li::marker{color:var(--muted)}
+.toc a{text-decoration:none;color:var(--text)}.toc a:hover{color:var(--accent);text-decoration:underline}
+footer{max-width:48rem;margin:0 auto 2.5rem;padding:0 1rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 1rem;font-size:.85rem;color:var(--muted)}
+footer nav{display:flex;gap:1.25rem}
+footer a{color:var(--muted);text-decoration:none}footer a:hover,footer a[aria-current]{color:var(--accent)}
+[dir=rtl] body{font-size:17.5px}
+[dir=rtl] .toc p{letter-spacing:0}
+[dir=rtl] .ltr{direction:ltr;unicode-bidi:isolate;text-align:right}
+@media (max-width:600px){main{margin:0;border:0;border-radius:0;box-shadow:none;padding:1.5rem 1.15rem 1.75rem}h1{font-size:1.45rem}.toc ol{columns:1}footer{margin-top:1.25rem}}
+@media (max-width:430px){.brand span{display:none}}
 </style>
 </head>
 <body>
-<div class="wrap">
-<header><span class="brand"><img src="icon.png" width="40" height="40" alt=""><span>Liyatmainna Qalbi</span></span><nav><a href="datenschutz.html" lang="de">Deutsch</a><a href="datenschutz-en.html" lang="en">English</a><a href="datenschutz-ar.html" lang="ar">العربية</a><a href="datenschutz-tr.html" lang="tr" aria-current="page">Türkçe</a><a href="datenschutz-fr.html" lang="fr">Français</a></nav></header>
+<header class="bar"><div class="bar-in"><a class="brand" href="datenschutz-tr.html"><img src="icon.png" width="32" height="32" alt=""><span>Liyatmainna Qalbi</span></a><nav class="lang" aria-label="Language"><a href="datenschutz.html" hreflang="de" lang="de" title="Deutsch" aria-label="Deutsch">DE</a><a href="datenschutz-en.html" hreflang="en" lang="en" title="English" aria-label="English">EN</a><a href="datenschutz-fr.html" hreflang="fr" lang="fr" title="Français" aria-label="Français">FR</a><a href="datenschutz-tr.html" hreflang="tr" lang="tr" title="Türkçe" aria-label="Türkçe" aria-current="page">TR</a><a href="datenschutz-ar.html" hreflang="ar" lang="ar" title="العربية" aria-label="العربية">AR</a></nav></div></header>
 <main>
 <h1>Gizlilik Politikası – Liyatmainna Qalbi (ليطمئن قلبي)</h1>
 <p>Son güncelleme: 26.12.2026. Bu bir çeviridir; Almanca metin esastır.</p>
-<h2>1. Veri sorumlusu</h2><p>Sara Salha, e-posta: liyatmainqalbi.app@gmail.com</p>
-<h2>2. Kısaca</h2><p>Verilerin çoğu cihazında kalır. Reklam, takip veya analiz aracı yoktur. Kayıt gerekmez. Veriler cihazından yalnızca aşağıdaki işlevler için çıkar.</p>
-<h2>3. Cihazındaki veriler</h2><p>Ayarlar, seçilen yer, hatırlatmalar, sayaçlar, geçmiş, favoriler, kendi zikirlerin, kişisel duaların ve diğer metinlerin cihazında saklanır. Kişisel dualar ve günlük kayıtları şifreli tutulur; anahtar cihazın güvenli deposundadır. Face ID, parmak izi veya kodla kilidi işletim sistemi denetler; biyometrik veri almayız. Dışa aktarırken bir dosya oluşturur ve nereye gideceğine sen karar verirsin; paylaşmadan önce kontrol et. Uygulama verileri iCloud veya bilgisayar yedeklerinde yer almaz. Cihazını değiştirir veya kaybedersen, önceden dışa aktarmadıysan veriler kaybolur; dışa aktarma yalnızca duaları ve şükür kayıtlarını içerir. Bu verilere erişimimiz yoktur.</p>
-<h2>4. Konum, namaz vakitleri, kıble</h2><p>Konum yalnızca iznınle ve uygulamayı kullanırken kullanılır. Bunun yerine bir yer yazabilirsin. Vakitler ve kıble yönü cihazda hesaplanır. Koordinatları yer adına çevirmek veya yazdığın yeri bulmak için işletim sisteminin hizmeti (Apple veya Google) kullanılır. Yer ve koordinatlar cihazda saklanır, sunucumuzda değil. Hukuki dayanak: rızan (GDPR md. 6(1)(a)); sistem ayarlarından geri alabilirsin.</p>
-<h2>5. Cami arama ve harita</h2><p>Konumunun veya seçtiğin yerin koordinatları aynı anda OpenStreetMap sorgu hizmetleri overpass-api.de (kullanım koşulları FOSSGIS e. V.) ve overpass.kumi.systems’e (Private.coffee, Avusturya) gönderilir; IP adresin de iletilir. Private.coffee, IP adreslerini yalnızca kısaltılmış kaydettiğini ve kayıtları en fazla 48 saat tuttuğunu belirtir. Sonuçlar cihazda önbelleğe alınır. Harita Apple Maps (iOS) veya Google Maps’tir (Android). Yol tarifine dokunduğunda cihazının harita uygulaması hedefle açılır. Hukuki dayanak: istediğin işlevin sunulması (md. 6(1)(b)).</p>
-<h2>6. Kur’an metinleri</h2><p>Metinler ve mealler ilk açılışta api.alquran.cloud’dan (Islamic Network) yüklenir ve cihazda saklanır. Sağlayıcı IP adresini ve istenen bölümü alır. Hizmetin API sayfasında bir gizlilik politikası bulamadık. Hukuki dayanak: md. 6(1)(b).</p>
-<h2>7. „Birbirimize dua“</h2><p>Adsız ve e-postasız, rastgele kimlikli bir hesap ancak bu bölümün kurallarını kabul ettiğinde oluşturulur. Bu sırada hCaptcha hizmeti uygulamayı bir insanın kullandığını kontrol eder; IP adresini ve cihaz ile isteğe ilişkin teknik bilgileri işler (hukuki dayanak: kötüye kullanımı önlemeye yönelik meşru menfaat, md. 6(1)(f)). Sunucuda IP adresini içerebilen teknik kayıtlar oluşur. Bu veriler takma adlıdır, anonim değildir. Saklananlar: paylaştığın dua (başlık, metin, renk, zaman, durum), hangi dualar için dua ettiğin, dua sayıları, şikâyetler ve nedenleri, engellediğin kişiler ve varsa yasaklama. Paylaşılan dualar adın olmadan başkalarına görünür. Şikâyet edilen dualar gizlenir; moderatörler bunları görebilir. Otomatik filtre bağlantı, e-posta, telefon numarası veya yasaklı sözcük içeren metinleri reddeder.</p>
+<nav class="toc" aria-label="İçindekiler"><p>İçindekiler</p><ol><li><a href="#s1">Veri sorumlusu</a></li><li><a href="#s2">Kısaca</a></li><li><a href="#s3">Cihazındaki veriler</a></li><li><a href="#s4">Konum, namaz vakitleri, kıble</a></li><li><a href="#s5">Cami arama ve harita</a></li><li><a href="#s6">Kur’an metinleri</a></li><li><a href="#s7">„Birbirimize dua“</a></li><li><a href="#s8">Bildirimler</a></li><li><a href="#s9">Uygulama güncellemeleri</a></li><li><a href="#s10">İletişim ve dış bağlantılar</a></li><li><a href="#s11">Alıcılar ve yurt dışına aktarım</a></li><li><a href="#s12">Saklama süresi ve silme</a></li><li><a href="#s13">Hakların</a></li><li><a href="#s14">Yaş</a></li></ol></nav>
+<h2 id="s1">1. Veri sorumlusu</h2><p>Sara Salha, e-posta: liyatmainqalbi.app@gmail.com</p>
+<h2 id="s2">2. Kısaca</h2><p>Verilerin çoğu cihazında kalır. Reklam, takip veya analiz aracı yoktur. Kayıt gerekmez. Veriler cihazından yalnızca aşağıdaki işlevler için çıkar.</p>
+<h2 id="s3">3. Cihazındaki veriler</h2><p>Ayarlar, seçilen yer, hatırlatmalar, sayaçlar, geçmiş, favoriler, kendi zikirlerin, kişisel duaların ve diğer metinlerin cihazında saklanır. Kişisel dualar ve günlük kayıtları şifreli tutulur; anahtar cihazın güvenli deposundadır. Face ID, parmak izi veya kodla kilidi işletim sistemi denetler; biyometrik veri almayız. Dışa aktarırken bir dosya oluşturur ve nereye gideceğine sen karar verirsin; paylaşmadan önce kontrol et. Uygulama verileri iCloud veya bilgisayar yedeklerinde yer almaz. Cihazını değiştirir veya kaybedersen, önceden dışa aktarmadıysan veriler kaybolur; dışa aktarma yalnızca duaları ve şükür kayıtlarını içerir. Bu verilere erişimimiz yoktur.</p>
+<h2 id="s4">4. Konum, namaz vakitleri, kıble</h2><p>Konum yalnızca iznınle ve uygulamayı kullanırken kullanılır. Bunun yerine bir yer yazabilirsin. Vakitler ve kıble yönü cihazda hesaplanır. Koordinatları yer adına çevirmek veya yazdığın yeri bulmak için işletim sisteminin hizmeti (Apple veya Google) kullanılır. Yer ve koordinatlar cihazda saklanır, sunucumuzda değil. Hukuki dayanak: rızan (GDPR md. 6(1)(a)); sistem ayarlarından geri alabilirsin.</p>
+<h2 id="s5">5. Cami arama ve harita</h2><p>Konumunun veya seçtiğin yerin koordinatları aynı anda OpenStreetMap sorgu hizmetleri overpass-api.de (kullanım koşulları FOSSGIS e. V.) ve overpass.kumi.systems’e (Private.coffee, Avusturya) gönderilir; IP adresin de iletilir. Private.coffee, IP adreslerini yalnızca kısaltılmış kaydettiğini ve kayıtları en fazla 48 saat tuttuğunu belirtir. Sonuçlar cihazda önbelleğe alınır. Harita Apple Maps (iOS) veya Google Maps’tir (Android). Yol tarifine dokunduğunda cihazının harita uygulaması hedefle açılır. Hukuki dayanak: istediğin işlevin sunulması (md. 6(1)(b)).</p>
+<h2 id="s6">6. Kur’an metinleri</h2><p>Metinler ve mealler ilk açılışta api.alquran.cloud’dan (Islamic Network) yüklenir ve cihazda saklanır. Sağlayıcı IP adresini ve istenen bölümü alır. Hizmetin API sayfasında bir gizlilik politikası bulamadık. Hukuki dayanak: md. 6(1)(b).</p>
+<h2 id="s7">7. „Birbirimize dua“</h2><p>Adsız ve e-postasız, rastgele kimlikli bir hesap ancak bu bölümün kurallarını kabul ettiğinde oluşturulur. Bu sırada hCaptcha hizmeti uygulamayı bir insanın kullandığını kontrol eder; IP adresini ve cihaz ile isteğe ilişkin teknik bilgileri işler (hukuki dayanak: kötüye kullanımı önlemeye yönelik meşru menfaat, md. 6(1)(f)). Sunucuda IP adresini içerebilen teknik kayıtlar oluşur. Bu veriler takma adlıdır, anonim değildir. Saklananlar: paylaştığın dua (başlık, metin, renk, zaman, durum), hangi dualar için dua ettiğin, dua sayıları, şikâyetler ve nedenleri, engellediğin kişiler ve varsa yasaklama. Paylaşılan dualar adın olmadan başkalarına görünür. Şikâyet edilen dualar gizlenir; moderatörler bunları görebilir. Otomatik filtre bağlantı, e-posta, telefon numarası veya yasaklı sözcük içeren metinleri reddeder.</p>
 <p>Dualar dini inanç ve sağlık bilgisi içerebilir (özel nitelikli veriler, GDPR md. 9). Seni veya başkasını tanıtacak ad ve ayrıntı yazma. Hukuki dayanak: her paylaşımda yeniden verdiğin açık rızan (md. 6(1)(a), md. 9(2)(a)). Paylaştığın duayı „Paylaşmayı bırak“ ile istediğin zaman sunucudan silebilir ve rızanı geleceğe dönük geri alabilirsin.</p>
 <p>Paylaşılan bir dua görünür olmadan önce uygunsuz içerik açısından otomatik olarak kontrol edilir. Yalnızca paylaşmak istediğin duanın başlığını ve metnini OpenAI’nin denetim arayüzüne göndeririz (OpenAI Ireland Ltd.; ABD’ye aktarım mümkündür, dayanak: Standart Sözleşme Maddeleri). Özel duaların hiçbir zaman gönderilmez. OpenAI’ye göre bu veriler eğitim için kullanılmaz. Sonuç: yayımlanır veya yayımlanmaz. Duan reddedilirse e-posta ile insan incelemesi isteyebilirsin. Metin içermeyen kontrol puanlarını en fazla 30 gün saklarız. Hukuki dayanak: açık rızan (GDPR m. 6/1-a, m. 9/2-a). Açık ihlalleri ve kendine zarar verme belirtilerini sunucumuzdaki bir filtre tespit eder; bu metinler OpenAI’ye gönderilmez. Rızanın kanıtı olarak bir tanımlayıcıyı ve zamanı en fazla 1 yıl saklarız.</p>
-<h2>8. Bildirimler</h2><p><strong>Yerel hatırlatmalar</strong> cihazda planlanır; bize veri gönderilmez.</p><p><strong>Anlık bildirimler</strong> (sunucu üzerinden) şu anda sunulmuyor. Cihazın için bildirim kimliği (push token) oluşturulmaz ve saklanmaz.</p>
-<h2>9. Uygulama güncellemeleri</h2><p>Açılışta uygulama Expo’ya güncelleme olup olmadığını sorar; IP adresi, işletim sistemi ve rastgele bir kurulum tanımlayıcısı işlenir. Hukuki dayanak: çalışan ve güvenli bir uygulamaya yönelik meşru menfaat (md. 6(1)(f)).</p>
-<h2>10. İletişim ve dış bağlantılar</h2><p>Bize e-posta yazarsan yanıtlamak için adresini ve mesajını işleriz (md. 6(1)(b) veya (f)). Posta kutumuz Google (Gmail) tarafından işletilir. Dış bağlantılar kendi gizlilik politikası olan sağlayıcılara gider.</p>
-<h2>11. Alıcılar ve yurt dışına aktarım</h2><ul><li><strong>Supabase</strong> (Supabase Pte. Ltd., Singapur): veritabanı, oturum, sunucu işlevi. Sunucu konumu: İrlanda (AB, AWS eu-west-1). Aktarım, veri işleme sözleşmesindeki AB Standart Sözleşme Maddelerine dayanır (supabase.com/legal/dpa).</li><li><strong>Expo</strong> (650 Industries, Inc., ABD): güncellemeler. AB-ABD Veri Gizliliği Çerçevesi sertifikalı olduğunu belirtir; ek olarak standart maddeler (expo.dev/privacy).</li><li><strong>hCaptcha</strong> (Intuition Machines, Inc., ABD): hesap oluşturulurken kötüye kullanıma karşı koruma (hcaptcha.com/privacy).</li><li><strong>OpenAI</strong> (OpenAI Ireland Ltd., İrlanda; ABD’ye aktarım mümkündür): Bölüm 7’ye göre paylaşılan duaların otomatik kontrolü, Standart Sözleşme Maddelerine dayanarak (openai.com/policies/privacy-policy).</li><li><strong>Apple</strong> ve <strong>Google</strong>: harita, yer arama, bildirim, e-posta; kendi gizlilik koşullarına göre, ABD’de de olabilir.</li><li><strong>Harita verisi ve Kur’an hizmetleri</strong>: 5. ve 6. bölümler.</li><li><strong>GitHub</strong>: bu sayfa GitHub Pages’te barındırılır; GitHub ziyaretçilerin IP adresini kaydeder.</li></ul>
-<h2>12. Saklama süresi ve silme</h2><ul><li>Cihazdaki veriler: uygulamada silene veya uygulamayı kaldırana kadar. İşletim sistemine göre korumalı bir anahtar kalabilir.</li><li>Paylaşılan dualar: „Paylaşmayı bırak“ ile veya duanla birlikte silene kadar. Çevrimdışıysan uygulama silmeyi sonra tamamlar.</li><li>Hesap, başkaları için ettiğin dualar ve engellemeler: Profil → Bilgi altında „Sunucu hesabını ve paylaşılan verileri sil“ seçene kadar. Yaptığın şikâyetler, inceleyebilmemiz için seninle bağlantısı olmadan kalır.</li><li>Yalnızca uygulamayı kaldırırsan sunucu verileri kalır ve artık uygulamadan silinemez. Bu yüzden önce sunucu hesabını sil.</li><li>E-postalar: talebin sonuçlanana ve saklama yükümlülüğü kalmayana kadar.</li></ul>
+<h2 id="s8">8. Bildirimler</h2><p><strong>Yerel hatırlatmalar</strong> cihazda planlanır; bize veri gönderilmez.</p><p><strong>Anlık bildirimler</strong> (sunucu üzerinden) şu anda sunulmuyor. Cihazın için bildirim kimliği (push token) oluşturulmaz ve saklanmaz.</p>
+<h2 id="s9">9. Uygulama güncellemeleri</h2><p>Açılışta uygulama Expo’ya güncelleme olup olmadığını sorar; IP adresi, işletim sistemi ve rastgele bir kurulum tanımlayıcısı işlenir. Hukuki dayanak: çalışan ve güvenli bir uygulamaya yönelik meşru menfaat (md. 6(1)(f)).</p>
+<h2 id="s10">10. İletişim ve dış bağlantılar</h2><p>Bize e-posta yazarsan yanıtlamak için adresini ve mesajını işleriz (md. 6(1)(b) veya (f)). Posta kutumuz Google (Gmail) tarafından işletilir. Dış bağlantılar kendi gizlilik politikası olan sağlayıcılara gider.</p>
+<h2 id="s11">11. Alıcılar ve yurt dışına aktarım</h2><ul><li><strong>Supabase</strong> (Supabase Pte. Ltd., Singapur): veritabanı, oturum, sunucu işlevi. Sunucu konumu: İrlanda (AB, AWS eu-west-1). Aktarım, veri işleme sözleşmesindeki AB Standart Sözleşme Maddelerine dayanır (supabase.com/legal/dpa).</li><li><strong>Expo</strong> (650 Industries, Inc., ABD): güncellemeler. AB-ABD Veri Gizliliği Çerçevesi sertifikalı olduğunu belirtir; ek olarak standart maddeler (expo.dev/privacy).</li><li><strong>hCaptcha</strong> (Intuition Machines, Inc., ABD): hesap oluşturulurken kötüye kullanıma karşı koruma (hcaptcha.com/privacy).</li><li><strong>OpenAI</strong> (OpenAI Ireland Ltd., İrlanda; ABD’ye aktarım mümkündür): Bölüm 7’ye göre paylaşılan duaların otomatik kontrolü, Standart Sözleşme Maddelerine dayanarak (openai.com/policies/privacy-policy).</li><li><strong>Apple</strong> ve <strong>Google</strong>: harita, yer arama, bildirim, e-posta; kendi gizlilik koşullarına göre, ABD’de de olabilir.</li><li><strong>Harita verisi ve Kur’an hizmetleri</strong>: 5. ve 6. bölümler.</li><li><strong>GitHub</strong>: bu sayfa GitHub Pages’te barındırılır; GitHub ziyaretçilerin IP adresini kaydeder.</li></ul>
+<h2 id="s12">12. Saklama süresi ve silme</h2><ul><li>Cihazdaki veriler: uygulamada silene veya uygulamayı kaldırana kadar. İşletim sistemine göre korumalı bir anahtar kalabilir.</li><li>Paylaşılan dualar: „Paylaşmayı bırak“ ile veya duanla birlikte silene kadar. Çevrimdışıysan uygulama silmeyi sonra tamamlar.</li><li>Hesap, başkaları için ettiğin dualar ve engellemeler: Profil → Bilgi altında „Sunucu hesabını ve paylaşılan verileri sil“ seçene kadar. Yaptığın şikâyetler, inceleyebilmemiz için seninle bağlantısı olmadan kalır.</li><li>Yalnızca uygulamayı kaldırırsan sunucu verileri kalır ve artık uygulamadan silinemez. Bu yüzden önce sunucu hesabını sil.</li><li>E-postalar: talebin sonuçlanana ve saklama yükümlülüğü kalmayana kadar.</li></ul>
 <p>Uygulamayı zaten kaldırdıysan silme için liyatmainqalbi.app@gmail.com adresine yaz. Adını bilmediğimizden, kayıtlarını bulmamızı sağlayacak bilgiler ver (ör. paylaştığın duanın başlığı ve tarihi).</p>
-<h2>13. Hakların</h2><p>Erişim, düzeltme, silme, kısıtlama, veri taşınabilirliği ve itiraz haklarına sahipsin (md. 15–21); rızanı geleceğe dönük geri alabilirsin (md. 7(3)). Bir veri koruma makamına şikâyette bulunabilirsin (md. 77), örneğin Almanya’daki Kuzey Ren-Vestfalya veri koruma makamı (ldi.nrw.de). Paylaşılan dualar yayımlanmadan önce otomatik olarak kontrol edilir (Bölüm 7); e-posta ile insan incelemesi isteyebilirsin. Profil çıkarma yapılmaz. Kullanım isteğe bağlıdır; konum veya bildirim olmadan uygulama elle girişle çalışır.</p>
-<h2>14. Yaş</h2><p>Uygulama 16 yaş ve üzeri kişilere yöneliktir. Daha küçüksen lütfen kullanma.</p>
-<a class="more" href="impressum-tr.html">Künye</a>
+<h2 id="s13">13. Hakların</h2><p>Erişim, düzeltme, silme, kısıtlama, veri taşınabilirliği ve itiraz haklarına sahipsin (md. 15–21); rızanı geleceğe dönük geri alabilirsin (md. 7(3)). Bir veri koruma makamına şikâyette bulunabilirsin (md. 77), örneğin Almanya’daki Kuzey Ren-Vestfalya veri koruma makamı (ldi.nrw.de). Paylaşılan dualar yayımlanmadan önce otomatik olarak kontrol edilir (Bölüm 7); e-posta ile insan incelemesi isteyebilirsin. Profil çıkarma yapılmaz. Kullanım isteğe bağlıdır; konum veya bildirim olmadan uygulama elle girişle çalışır.</p>
+<h2 id="s14">14. Yaş</h2><p>Uygulama 16 yaş ve üzeri kişilere yöneliktir. Daha küçüksen lütfen kullanma.</p>
 </main>
-</div>
+<footer><span dir="ltr">© 2026 Liyatmainna Qalbi</span><nav><a href="datenschutz-tr.html" aria-current="page">Gizlilik Politikası</a><a href="impressum-tr.html">Künye</a></nav></footer>
 </body>
 </html>

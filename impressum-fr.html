@@ -2,51 +2,65 @@
 <html lang="fr" dir="ltr">
 <head>
 <meta charset="utf-8">
-<link rel="icon" href="icon.png">
-<link rel="apple-touch-icon" href="icon.png">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mentions légales</title>
-<meta name="theme-color" content="#F6E6E4">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="alternate" hreflang="de" href="impressum.html">
+<link rel="alternate" hreflang="en" href="impressum-en.html">
+<link rel="alternate" hreflang="fr" href="impressum-fr.html">
+<link rel="alternate" hreflang="tr" href="impressum-tr.html">
+<link rel="alternate" hreflang="ar" href="impressum-ar.html">
+<meta name="theme-color" content="#FFFFFF">
 <style>
-:root{color-scheme:light;--bg:#F6E6E4;--bg2:#FDF3EB;--card:rgba(253,243,235,.82);--line:#E8D5D0;--text:#490D20;--muted:#685659;--accent:#65253B;--pill:#EFC8D3;--onpill:#4A3238}
+:root{color-scheme:light;--bg:#F6F1F0;--card:#FFFFFF;--line:#EAE0DE;--text:#2A1A20;--muted:#6E5D62;--accent:#7A2E46;--soft:#F8EDEF}
 *{box-sizing:border-box}
-html{background:var(--bg)}
-body{margin:0;min-height:100vh;color:var(--text);font:17px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,"Noto Sans Arabic",sans-serif;background:radial-gradient(120% 60% at 50% 0%,var(--bg2) 0%,var(--bg) 70%) fixed;overflow-wrap:anywhere;-webkit-font-smoothing:antialiased}
-.wrap{max-width:44rem;margin:0 auto;padding:1.25rem 1rem 3rem}
-header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.75rem;margin-bottom:1.25rem}
-.brand{font-weight:600;letter-spacing:.01em;color:var(--accent);display:flex;align-items:center;gap:.6rem}
-.brand img{width:3rem;height:3rem;border-radius:.7rem;box-shadow:0 2px 8px -3px rgba(74,50,56,.45)}
-nav{display:flex;flex-wrap:wrap;gap:.35rem}
-nav a{font-size:.85rem;text-decoration:none;color:var(--muted);padding:.3rem .7rem;border-radius:999px;border:1px solid var(--line);background:var(--card);transition:background .15s}
-nav a:hover{background:var(--pill)}
-nav a[aria-current]{background:var(--pill);color:var(--onpill);border-color:var(--onpill);font-weight:600}
-main{background:var(--card);border:1px solid var(--line);border-radius:1.5rem;padding:1.75rem 1.5rem 1.5rem;box-shadow:0 10px 30px -18px rgba(74,50,56,.45);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
-h1{font-size:1.7rem;line-height:1.25;margin:0 0 1rem;letter-spacing:-.01em}
-h2{font-size:1.1rem;line-height:1.4;margin:2rem 0 .5rem;padding-top:1.25rem;border-top:1px solid var(--line);color:var(--accent)}
+html{background:var(--bg);scroll-behavior:smooth;scroll-padding-top:5rem}
+body{margin:0;color:var(--text);font:16.5px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,"Noto Sans Arabic",sans-serif;overflow-wrap:anywhere;-webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%}
+.bar{position:sticky;top:0;z-index:2;background:rgba(255,255,255,.92);-webkit-backdrop-filter:saturate(1.4) blur(10px);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+.bar-in{max-width:48rem;margin:0 auto;padding:.6rem 1rem;display:flex;align-items:center;justify-content:space-between;gap:.75rem}
+.brand{display:flex;align-items:center;gap:.6rem;color:var(--text);text-decoration:none;font-weight:600;font-size:.98rem;white-space:nowrap;min-width:0}
+.brand img{width:2rem;height:2rem;border-radius:.5rem;flex:none}
+.lang{display:flex;flex:none;background:var(--soft);border-radius:.6rem;padding:.2rem;gap:.1rem}
+.lang a{display:block;min-width:2.25rem;text-align:center;padding:.3rem .45rem;border-radius:.45rem;font-size:.78rem;font-weight:600;letter-spacing:.03em;color:var(--muted);text-decoration:none}
+.lang a:hover{color:var(--accent)}
+.lang a[aria-current]{background:var(--card);color:var(--accent);box-shadow:0 1px 3px rgba(42,26,32,.14)}
+main{max-width:48rem;margin:1.5rem auto;padding:2.25rem 2.25rem 2rem;background:var(--card);border:1px solid var(--line);border-radius:1rem;box-shadow:0 1px 2px rgba(42,26,32,.04),0 8px 24px -16px rgba(42,26,32,.18)}
+h1{font-size:1.75rem;line-height:1.25;letter-spacing:-.015em;margin:0 0 .35rem}
+h1+p{color:var(--muted);font-size:.9rem;margin:0 0 1.25rem}
+h2{font-size:1.08rem;line-height:1.4;margin:2.1rem 0 .45rem;color:var(--accent)}
 h3{font-size:1rem;margin:1.25rem 0 .25rem}
-p{margin:.5rem 0}
-ul{margin:.5rem 0;padding-inline-start:1.25rem}
+p{margin:.45rem 0}
+ul{margin:.5rem 0;padding-inline-start:1.2rem}
 li{margin:.3rem 0}li::marker{color:var(--accent)}
 strong{font-weight:650}
-a{color:var(--accent);text-underline-offset:3px}
-mark{background:#FFE58A;color:#000;border-radius:.25rem;padding:0 .2rem}
-.more{display:inline-block;margin-top:1.25rem;padding:.65rem 1.1rem;border-radius:999px;background:var(--pill);color:var(--onpill);text-decoration:none;font-weight:600}
-.more:hover{filter:brightness(.97)}
-[dir=rtl] body{font-size:18px}
-@media (max-width:480px){main{padding:1.35rem 1.1rem 1.25rem;border-radius:1.25rem}h1{font-size:1.45rem}}
+a{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px}
+mark{background:#FFE58A;color:#000;border-radius:.2rem;padding:0 .2rem}
+.toc{margin:1.25rem 0 .5rem;padding:1rem 1.25rem;background:var(--soft);border-radius:.75rem}
+.toc p{margin:0 0 .35rem;font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.toc ol{margin:0;padding-inline-start:1.4rem;columns:2;column-gap:2rem;font-size:.92rem}
+.toc li{margin:.15rem 0;break-inside:avoid}.toc li::marker{color:var(--muted)}
+.toc a{text-decoration:none;color:var(--text)}.toc a:hover{color:var(--accent);text-decoration:underline}
+footer{max-width:48rem;margin:0 auto 2.5rem;padding:0 1rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 1rem;font-size:.85rem;color:var(--muted)}
+footer nav{display:flex;gap:1.25rem}
+footer a{color:var(--muted);text-decoration:none}footer a:hover,footer a[aria-current]{color:var(--accent)}
+[dir=rtl] body{font-size:17.5px}
+[dir=rtl] .toc p{letter-spacing:0}
+[dir=rtl] .ltr{direction:ltr;unicode-bidi:isolate;text-align:right}
+@media (max-width:600px){main{margin:0;border:0;border-radius:0;box-shadow:none;padding:1.5rem 1.15rem 1.75rem}h1{font-size:1.45rem}.toc ol{columns:1}footer{margin-top:1.25rem}}
+@media (max-width:430px){.brand span{display:none}}
 </style>
 </head>
 <body>
-<div class="wrap">
-<header><span class="brand"><img src="icon.png" width="40" height="40" alt=""><span>Liyatmainna Qalbi</span></span><nav><a href="impressum.html" lang="de">Deutsch</a><a href="impressum-en.html" lang="en">English</a><a href="impressum-ar.html" lang="ar">العربية</a><a href="impressum-tr.html" lang="tr">Türkçe</a><a href="impressum-fr.html" lang="fr" aria-current="page">Français</a></nav></header>
+<header class="bar"><div class="bar-in"><a class="brand" href="datenschutz-fr.html"><img src="icon.png" width="32" height="32" alt=""><span>Liyatmainna Qalbi</span></a><nav class="lang" aria-label="Language"><a href="impressum.html" hreflang="de" lang="de" title="Deutsch" aria-label="Deutsch">DE</a><a href="impressum-en.html" hreflang="en" lang="en" title="English" aria-label="English">EN</a><a href="impressum-fr.html" hreflang="fr" lang="fr" title="Français" aria-label="Français" aria-current="page">FR</a><a href="impressum-tr.html" hreflang="tr" lang="tr" title="Türkçe" aria-label="Türkçe">TR</a><a href="impressum-ar.html" hreflang="ar" lang="ar" title="العربية" aria-label="العربية">AR</a></nav></div></header>
 <main>
 <h1>Mentions légales</h1>
-<h2>Informations selon le § 5 DDG (Allemagne)</h2><p>Sara Salha</p><p>c/o Alboush IT &amp; Webdesign</p><p>An der Knippenburg 114</p><p>46236 Bottrop</p><p>Allemagne</p>
-<h2>Contact</h2><p>E-mail : liyatmainqalbi.app@gmail.com</p>
-<h2>Responsable du contenu</h2><p>Sara Salha, adresse ci-dessus</p>
+
+<h2 id="s1">Informations selon le § 5 DDG (Allemagne)</h2><p>Sara Salha</p><p>c/o Alboush IT &amp; Webdesign</p><p>An der Knippenburg 114</p><p>46236 Bottrop</p><p>Allemagne</p>
+<h2 id="s2">Contact</h2><p>E-mail : liyatmainqalbi.app@gmail.com</p>
+<h2 id="s3">Responsable du contenu</h2><p>Sara Salha, adresse ci-dessus</p>
 <p>L’application « Liyatmainna Qalbi » est un projet privé et non commercial, sans revenus, publicité ni achats intégrés.</p>
-<a class="more" href="datenschutz-fr.html">Politique de confidentialité</a>
 </main>
-</div>
+<footer><span dir="ltr">© 2026 Liyatmainna Qalbi</span><nav><a href="datenschutz-fr.html">Politique de confidentialité</a><a href="impressum-fr.html" aria-current="page">Mentions légales</a></nav></footer>
 </body>
 </html>
